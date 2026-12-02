@@ -1,0 +1,11 @@
+{
+  "name": "Remix ONOS Visit Log",
+  "description": "Offline-first field visit and call log for Mirik Life Sciences representatives with weekly doctor routes, GPS capture, photo logging, WhatsApp reporting, and manager coverage analytics.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
